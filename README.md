@@ -4,7 +4,8 @@
 
 Umbra is a perpetual futures exchange where **your positions are private**. Collateral is held as shielded notes in a Merkle tree. Opening, closing and liquidating a position are Groth16 zero-knowledge proofs that the contract verifies on-chain with NEAR's `alt_bn128` host functions. Market, side, size, entry price, leverage and PnL never appear on-chain.
 
-- **App:** https://wasimshekh00007-star.github.io/umbra/
+- **App:** https://umbra-perps.surge.sh/
+- **Backup (GitHub Pages):** https://wasimshekh00007-star.github.io/umbra/
 - **Perp contract:** [`umbra-perps.testnet`](https://testnet.nearblocks.io/address/umbra-perps.testnet)
 - **Test collateral (tUSDC, NEP-141 with faucet):** [`umbra-usdc.testnet`](https://testnet.nearblocks.io/address/umbra-usdc.testnet)
 - **Markets:** NEAR-PERP and BTC-PERP, up to 20x, market orders.
@@ -137,7 +138,8 @@ npm run e2e:testnet            # full deposit/open/close/liquidate/withdraw/repl
 
 # frontend
 npm run web:dev                # http://localhost:5173
-npm run web:build              # static site in web/site (deployed to GitHub Pages)
+npm run web:build              # static site in web/site
+# published to https://umbra-perps.surge.sh/  (backup: GitHub Pages)
 (cd web && node e2e/click-test.mjs)   # headless Chrome click test against testnet
 
 # rebuild circuits/keys (produces NEW keys: you must then redeploy the contract)
