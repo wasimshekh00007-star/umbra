@@ -23,6 +23,10 @@ p.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
 const cdp = await p.createCDPSession();
 await cdp.send('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: DL });
 await p.setViewport({ width: 1440, height: 900 });
+if (process.env.BURNER_FILE) {
+  const burner = fs.readFileSync(process.env.BURNER_FILE, 'utf8');
+  await p.evaluateOnNewDocument((j) => localStorage.setItem('umbra:burner', j), burner);
+}
 await p.goto(URL, { waitUntil: 'networkidle2' });
 const $ = (id) => `[data-testid=${id}]`;
 const click = async (id) => { await p.waitForSelector($(id), { visible: true, timeout: 60000 }); await p.click($(id)); };
