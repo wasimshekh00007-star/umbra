@@ -1,0 +1,21 @@
+# dependencies / build output
+node_modules/
+contract/target/
+web/site/
+web/dist/
+circuits/artifacts/
+circuits/ptau/
+circuits/keys/*.zkey
+*.log
+.DS_Store
+# secrets: never commit
+.env
+*.pem
+*keeper*.json
+!scripts/keeper.mjs
+*-wallet*.json
+*e2e-wallets*.json
+umbra-private/
+.near-credentials/
+stark-spike/*/target/
+stark-spike/proofs/

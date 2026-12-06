@@ -1,0 +1,72 @@
+[
+ {
+  "proof": "n1024_96bit",
+  "steps": 1024,
+  "security_bits": 95,
+  "proof_bytes": 29615,
+  "tx": "Cgt4kS5nSDmoqNEg232WWtz3pVg77FvSoV5aqHq6eEZE",
+  "total_tgas": 19.5,
+  "log": "stark verify ok=true deserialize_gas=579668466699 verify_gas=15720615940263",
+  "failure": ""
+ },
+ {
+  "proof": "n16384_128bit",
+  "steps": 16384,
+  "security_bits": 127,
+  "proof_bytes": 64229,
+  "tx": "dWtU2VFWHazJnKsQut7yKFSDu6Z3t9KuN4nH8QReRJd",
+  "total_tgas": 37.7,
+  "log": "stark verify ok=true deserialize_gas=1069540680123 verify_gas=31834651744635",
+  "failure": ""
+ },
+ {
+  "proof": "n16384_96bit",
+  "steps": 16384,
+  "security_bits": 95,
+  "proof_bytes": 52634,
+  "tx": "GDunPvG2dRYFmXEXmHEnaKymXaRGaHRhspwUtQuMW2UR",
+  "total_tgas": 30.5,
+  "log": "stark verify ok=true deserialize_gas=891200089563 verify_gas=25328249576787",
+  "failure": ""
+ },
+ {
+  "proof": "n65536_128bit",
+  "steps": 65536,
+  "security_bits": 127,
+  "proof_bytes": 83312,
+  "tx": "47T9ANkJTBdneBYfgf6X5DvQDyC58CTxt3e9FDfbJTxy",
+  "total_tgas": 47.5,
+  "log": "stark verify ok=true deserialize_gas=1284952187775 verify_gas=40534502485095",
+  "failure": ""
+ },
+ {
+  "proof": "n65536_96bit",
+  "steps": 65536,
+  "security_bits": 95,
+  "proof_bytes": 68930,
+  "tx": "1Kc9fhqo15uY4g5ndTsXpuNrT1jVfwTxd7GVBeJ7Twv",
+  "total_tgas": 38.5,
+  "log": "stark verify ok=true deserialize_gas=1077948423687 verify_gas=32436710852439",
+  "failure": ""
+ },
+ {
+  "proof": "wide64_n16384_128bit",
+  "steps": 16384,
+  "security_bits": 127,
+  "proof_bytes": 106146,
+  "tx": "nE6uASrRkVE47QRu5ETbza2GUJ3Xy8YyV9k9rvF6bvS",
+  "total_tgas": 46.1,
+  "log": "stark verify ok=true deserialize_gas=2504115319599 verify_gas=36855725923635",
+  "failure": ""
+ },
+ {
+  "proof": "wide64_n65536_128bit",
+  "steps": 65536,
+  "security_bits": 127,
+  "proof_bytes": 123980,
+  "tx": "92Gnd4u9XtU7bgk489Vt4sGMfGtj6nJFE7sUv3363mwt",
+  "total_tgas": 55.1,
+  "log": "stark verify ok=true deserialize_gas=2698595091855 verify_gas=44849673407751",
+  "failure": ""
+ }
+]

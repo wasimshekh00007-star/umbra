@@ -1,0 +1,15 @@
+import puppeteer from 'puppeteer-core';
+const URL = process.env.URL || 'http://localhost:4173/';
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: true, args: ['--no-sandbox'] });
+const p = await b.newPage();
+const errs = [];
+p.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warn') errs.push(`${m.type()}: ${m.text()}`); });
+p.on('pageerror', (e) => errs.push('pageerror: ' + e.message));
+p.on('requestfailed', (r) => errs.push('reqfail: ' + r.url() + ' ' + r.failure()?.errorText));
+await p.setViewport({ width: 1440, height: 900 });
+await p.goto(URL, { waitUntil: 'networkidle2' });
+await new Promise((r) => setTimeout(r, 6000));
+await p.screenshot({ path: '/workspace/umbra-private/shot-desktop.png' });
+console.log('mark', await p.$eval('[data-testid=mark]', (e) => e.textContent));
+console.log(errs.join('\n') || 'no console errors');
+await b.close();

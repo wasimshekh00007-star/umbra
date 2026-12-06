@@ -1,0 +1,8 @@
+[package]
+name = "umbra-stark-prover"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+winterfell = "0.13.1"
+umbra-stark-air = { path = "../air" }

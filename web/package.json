@@ -1,0 +1,36 @@
+{
+  "name": "web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@near-wallet-selector/core": "^10.1.4",
+    "@near-wallet-selector/meteor-wallet": "^10.1.4",
+    "@near-wallet-selector/modal-ui": "^10.1.4",
+    "@near-wallet-selector/my-near-wallet": "^10.1.4",
+    "@noble/hashes": "^2.4.0",
+    "@noble/post-quantum": "^0.7.1",
+    "@zk-kit/baby-jubjub": "^1.0.3",
+    "buffer": "^6.0.3",
+    "lightweight-charts": "^5.3.0",
+    "near-api-js": "^5.1.1",
+    "poseidon-lite": "^0.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "snarkjs": "^0.7.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "puppeteer-core": "^24.43.1",
+    "vite": "^8.4.0"
+  }
+}

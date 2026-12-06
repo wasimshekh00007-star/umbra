@@ -1,0 +1,29 @@
+{
+  "name": "umbra",
+  "version": "1.0.0",
+  "description": "Umbra: private perpetual futures on NEAR testnet (unaudited)",
+  "main": "index.js",
+  "scripts": {
+    "test:circuits": "cd circuits && node --test test/circuits.test.mjs",
+    "test:contract": "cd contract && cargo test",
+    "fixtures": "node scripts/gen-fixtures.mjs",
+    "e2e:testnet": "node scripts/e2e-testnet.mjs",
+    "relayer": "node scripts/relayer.mjs",
+    "keeper": "node scripts/keeper.mjs",
+    "web:dev": "cd web && npx vite",
+    "web:build": "cd web && npx vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@noble/hashes": "^2.4.0",
+    "@noble/post-quantum": "^0.7.1",
+    "@zk-kit/baby-jubjub": "^1.0.3",
+    "near-api-js": "^5.1.1",
+    "poseidon-lite": "^0.3.0",
+    "snarkjs": "^0.7.5"
+  },
+  "private": true
+}
